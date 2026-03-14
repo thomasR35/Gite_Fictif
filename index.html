@@ -66,7 +66,7 @@
     <section class="presentation" id="presentation" aria-labelledby="presentation-title">
       <div class="presentation__inner">
 
-        <div class="presentation__images reveal">
+        <figure class="presentation__images reveal">
           <img
             class="presentation__image-main"
             src="https://images.unsplash.com/photo-1571055107559-3e67626fa8be?w=800&q=80"
@@ -81,7 +81,7 @@
             width="600" height="450"
             loading="lazy"
           >
-        </div>
+        </figure>
 
         <div class="presentation__text">
           <p class="label reveal">Notre maison</p>
@@ -134,32 +134,29 @@
           La maison<br><em>en images</em>
         </h2>
       </header>
-      <div class="galerie__grid reveal" role="list" aria-label="Photos du gîte">
-        <figure class="galerie__item galerie__item--1" role="listitem">
+      <ul class="galerie__grid reveal" aria-label="Photos du gîte">
+        <li class="galerie__item galerie__item--1">
           <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80"
                alt="Salon lumineux avec vue mer" loading="lazy" width="800" height="800">
-        </figure>
-        <figure class="galerie__item galerie__item--2" role="listitem">
+        </li>
+        <li class="galerie__item galerie__item--2">
           <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=80"
                alt="Chambre avec literie blanche" loading="lazy" width="600" height="400">
-        </figure>
-        <figure class="galerie__item galerie__item--3" role="listitem">
+        </li>
+        <li class="galerie__item galerie__item--3">
           <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80"
                alt="Vue panoramique sur l'océan" loading="lazy" width="600" height="400">
-        </figure>
-        <figure class="galerie__item galerie__item--4" role="listitem">
+        </li>
+        <li class="galerie__item galerie__item--4">
           <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=700&q=80"
                alt="Cuisine équipée moderne" loading="lazy" width="700" height="400">
-        </figure>
-        <figure class="galerie__item galerie__item--5" role="listitem">
+        </li>
+        <li class="galerie__item galerie__item--5">
           <img src="https://images.unsplash.com/photo-1595521906523-9a7ede9c7b97?w=600&q=80"
                alt="Terrasse avec salon de jardin" loading="lazy" width="600" height="400">
-        </figure>
-      </div>
-    </section>
-
-    <!-- ─────────────────────────────────────
-         BANDEAU PARALLAXE 2 — stats
+        </li>
+      </ul>
+    </section> — stats
     ───────────────────────────────────────── -->
     <div class="parallax parallax--piscine" data-parallax-section aria-hidden="true">
       <div class="parallax__bg" data-parallax data-speed="0.3"></div>
@@ -169,18 +166,12 @@
           Une adresse<br><em>d'exception</em>
         </h2>
         <dl class="stats reveal reveal--delay-2">
-          <div class="stats__item">
-            <dt class="stats__label">de la plage</dt>
-            <dd class="stats__number">200m</dd>
-          </div>
-          <div class="stats__item">
-            <dt class="stats__label">Vue mer</dt>
-            <dd class="stats__number">180°</dd>
-          </div>
-          <div class="stats__item">
-            <dt class="stats__label">de confort</dt>
-            <dd class="stats__number">120m²</dd>
-          </div>
+          <dt class="stats__label">de la plage</dt>
+          <dd class="stats__number">200m</dd>
+          <dt class="stats__label">Vue mer</dt>
+          <dd class="stats__number">180°</dd>
+          <dt class="stats__label">de confort</dt>
+          <dd class="stats__number">120m²</dd>
         </dl>
       </div>
     </div>
@@ -320,34 +311,25 @@
           </p>
 
           <address style="font-style: normal; margin-top: 2rem;">
-            <div class="contact__detail reveal reveal--delay-3">
+            <p class="contact__detail reveal reveal--delay-3">
               <span class="contact__detail-icon" aria-hidden="true">📍</span>
-              <div>
-                <strong class="contact__detail-label">Adresse</strong>
-                <span class="contact__detail-value">12 chemin du Phare, 29680 Roscoff, Bretagne</span>
-              </div>
-            </div>
-            <div class="contact__detail reveal reveal--delay-3">
+              <strong class="contact__detail-label">Adresse</strong>
+              <span class="contact__detail-value">12 chemin du Phare, 29680 Roscoff, Bretagne</span>
+            </p>
+            <p class="contact__detail reveal reveal--delay-3">
               <span class="contact__detail-icon" aria-hidden="true">📞</span>
-              <div>
-                <strong class="contact__detail-label">Téléphone</strong>
-                <a class="contact__detail-value" href="tel:+33612345678">+33 6 12 34 56 78</a>
-              </div>
-            </div>
-            <div class="contact__detail reveal reveal--delay-3">
+              <strong class="contact__detail-label">Téléphone</strong>
+              <a class="contact__detail-value" href="tel:+33612345678">+33 6 12 34 56 78</a>
+            </p>
+            <p class="contact__detail reveal reveal--delay-3">
               <span class="contact__detail-icon" aria-hidden="true">✉</span>
-              <div>
-                <strong class="contact__detail-label">E-mail</strong>
-                <a class="contact__detail-value" href="mailto:contact@lesembruns-bretagne.fr">
-                  contact@lesembruns-bretagne.fr
-                </a>
-              </div>
-            </div>
+              <strong class="contact__detail-label">E-mail</strong>
+              <a class="contact__detail-value" href="mailto:contact@lesembruns-bretagne.fr">contact@lesembruns-bretagne.fr</a>
+            </p>
           </address>
         </div>
 
-        <div class="contact__form reveal reveal--delay-1">
-          <form id="contact-form" novalidate>
+        <form class="contact__form reveal reveal--delay-1" id="contact-form" novalidate>
             <div class="contact__form-row">
               <div class="contact__field">
                 <label class="contact__label" for="prenom">Prénom</label>
@@ -389,7 +371,6 @@
               Envoyer la demande →
             </button>
           </form>
-        </div>
 
       </div>
     </section>
@@ -415,7 +396,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="js/nav.js"></script>
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="js/nav.js"></script>
   <script src="js/parallax.js"></script>
   <script src="js/reveal.js"></script>
   <script>
@@ -423,14 +404,4 @@
     document.getElementById('contact-form').addEventListener('submit', (e) => {
       e.preventDefault();
       const btn = document.getElementById('submit-btn');
-      btn.textContent = '✓ Message envoyé !';
-      btn.classList.add('contact__submit--sent');
-      setTimeout(() => {
-        btn.textContent = 'Envoyer la demande →';
-        btn.classList.remove('contact__submit--sent');
-      }, 3000);
-    });
-  </script>
-
-</body>
-</html>
+      btn.textConte
