@@ -1,19 +1,11 @@
-// ─────────────────────────────────────────
 // MAIN.SCSS — Point d'entrée
-// Importer dans cet ordre : config → base → composants
-// ─────────────────────────────────────────
+// @use moderne — chaque partial importe ses propres variables
 
-// 1. Configuration
-@use 'variables' as *;   // couleurs, fonts, breakpoints, espacements
-
-// 2. Base
-@use 'base';             // reset, typo globale, boutons, animations
-
-// 3. Composants
+@use 'base';
 @use 'nav';
 @use 'hero';
 @use 'parallax';
-@use 'sections';         // présentation, galerie, services
+@use 'sections';
 @use 'tarifs';
 @use 'contact';
 @use 'footer';
