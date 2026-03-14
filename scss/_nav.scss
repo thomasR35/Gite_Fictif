@@ -1,0 +1,83 @@
+// ─────────────────────────────────────────
+// NAVIGATION
+// ─────────────────────────────────────────
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 3rem;
+  transition: all 0.4s ease;
+
+  // État scrollé
+  &--scrolled {
+    background: rgba($color-foam, 0.96);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06);
+    padding: 0.85rem 3rem;
+
+    .nav__logo   { color: $color-ocean; }
+    .nav__link   { color: $color-text-light; }
+    .nav__cta    { border-color: $color-ocean; color: $color-ocean !important; }
+  }
+
+  // Logo
+  &__logo {
+    font-family: $font-display;
+    font-size: 1.4rem;
+    font-weight: 300;
+    letter-spacing: 0.04em;
+    color: $color-white;
+    transition: color 0.4s;
+  }
+
+  // Liste de liens
+  &__links {
+    display: flex;
+    gap: 2.5rem;
+  }
+
+  // Lien individuel
+  &__link {
+    font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba($color-white, 0.85);
+    transition: color $transition-base;
+
+    &:hover {
+      color: $color-gold !important;
+    }
+  }
+
+  // Bouton CTA dans la nav
+  &__cta {
+    padding: 0.55rem 1.4rem;
+    border: 1px solid rgba($color-white, 0.6);
+    border-radius: 2px;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: $color-white !important;
+    transition: all $transition-base !important;
+
+    &:hover {
+      background: $color-gold !important;
+      border-color: $color-gold !important;
+      color: $color-white !important;
+    }
+  }
+
+  @media (max-width: $bp-tablet) {
+    padding: 1rem 1.5rem;
+
+    &--scrolled { padding: 0.75rem 1.5rem; }
+    &__links    { display: none; }
+  }
+}

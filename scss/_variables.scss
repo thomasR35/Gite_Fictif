@@ -1,0 +1,51 @@
+// ─────────────────────────────────────────
+// COULEURS
+// ─────────────────────────────────────────
+
+$color-sand:         #f2ede4;
+$color-sand-dark:    #e0d8cc;
+$color-ocean:        #1a4a6b;
+$color-ocean-light:  #2e6d9e;
+$color-ocean-pale:   #d4e8f5;
+$color-foam:         #f8f6f2;
+$color-slate:        #3a4a55;
+$color-gold:         #c9a96e;
+$color-gold-dark:    #b8924f;
+$color-white:        #ffffff;
+$color-text:         #2a3540;
+$color-text-light:   #6a7d8a;
+$color-deep:         #0e2535;
+
+// ─────────────────────────────────────────
+// TYPOGRAPHIE
+// ─────────────────────────────────────────
+
+$font-display: 'Cormorant Garamond', Georgia, serif;
+$font-body:    'Jost', sans-serif;
+$font-mono:    'Courier New', monospace;
+
+// ─────────────────────────────────────────
+// BREAKPOINTS
+// ─────────────────────────────────────────
+
+$bp-mobile:  480px;
+$bp-tablet:  768px;
+$bp-desktop: 1100px;
+$bp-wide:    1400px;
+
+// ─────────────────────────────────────────
+// ESPACEMENTS
+// ─────────────────────────────────────────
+
+$section-padding:       8rem 3rem;
+$section-padding-sm:    4rem 1.5rem;
+$container-max-width:   1100px;
+$gap-grid:              2rem;
+
+// ─────────────────────────────────────────
+// TRANSITIONS
+// ─────────────────────────────────────────
+
+$transition-fast:   0.2s ease;
+$transition-base:   0.3s ease;
+$transition-slow:   0.6s ease;

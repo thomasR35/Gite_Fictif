@@ -1,0 +1,49 @@
+// ─────────────────────────────────────────
+// FOOTER
+// ─────────────────────────────────────────
+
+.footer {
+  background: $color-deep;
+  padding: 3rem;
+  text-align: center;
+
+  &__logo {
+    font-family: $font-display;
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: $color-white;
+    margin-bottom: 1rem;
+    letter-spacing: 0.04em;
+  }
+
+  &__tagline {
+    font-size: 0.75rem;
+    color: rgba($color-white, 0.35);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+  }
+
+  &__links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  &__link {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba($color-white, 0.35);
+    transition: color $transition-base;
+
+    &:hover { color: $color-gold; }
+  }
+
+  &__copy {
+    font-size: 0.75rem;
+    color: rgba($color-white, 0.2);
+    font-weight: 300;
+  }
+}

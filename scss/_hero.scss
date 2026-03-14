@@ -1,0 +1,112 @@
+// ─────────────────────────────────────────
+// HERO
+// ─────────────────────────────────────────
+
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  // Fond parallaxe
+  &__bg {
+    position: absolute;
+    inset: -15%;
+    background:
+      linear-gradient(
+        to bottom,
+        rgba(10, 30, 50, 0.45) 0%,
+        rgba(10, 30, 50, 0.20) 50%,
+        rgba(10, 30, 50, 0.55) 100%
+      ),
+      url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1800&q=80')
+      center / cover no-repeat;
+    will-change: transform;
+  }
+
+  // Contenu centré
+  &__content {
+    position: relative;
+    text-align: center;
+    color: $color-white;
+    padding: 0 2rem;
+  }
+
+  // Surtitre
+  &__eyebrow {
+    font-family: $font-body;
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: $color-gold;
+    margin-bottom: 1.5rem;
+    opacity: 0;
+    animation: fadeUp 1s 0.3s forwards;
+  }
+
+  // Titre principal
+  &__title {
+    font-family: $font-display;
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    font-weight: 300;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin-bottom: 1.5rem;
+    opacity: 0;
+    animation: fadeUp 1s 0.6s forwards;
+
+    em {
+      font-style: italic;
+      font-weight: 300;
+    }
+  }
+
+  // Sous-titre
+  &__subtitle {
+    font-size: 1rem;
+    font-weight: 300;
+    letter-spacing: 0.06em;
+    color: rgba($color-white, 0.8);
+    margin-bottom: 3rem;
+    opacity: 0;
+    animation: fadeUp 1s 0.9s forwards;
+  }
+
+  // Groupe de boutons
+  &__actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    opacity: 0;
+    animation: fadeUp 1s 1.2s forwards;
+  }
+
+  // Indicateur de scroll
+  &__scroll-hint {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba($color-white, 0.6);
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0;
+    animation: fadeUp 1s 1.8s forwards;
+
+    &::after {
+      content: '';
+      width: 1px;
+      height: 40px;
+      background: rgba($color-white, 0.4);
+      animation: scrollLine 2s 2s infinite;
+    }
+  }
+}

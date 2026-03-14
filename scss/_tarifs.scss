@@ -1,0 +1,131 @@
+// ─────────────────────────────────────────
+// SECTION : TARIFS
+// ─────────────────────────────────────────
+
+.tarifs {
+  padding: $section-padding;
+  background: $color-white;
+
+  &__header {
+    text-align: center;
+    margin-bottom: 5rem;
+  }
+
+  &__grid {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+
+    @media (max-width: $bp-tablet) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__note {
+    text-align: center;
+    margin-top: 2.5rem;
+    font-size: 0.8rem;
+    color: $color-text-light;
+    font-weight: 300;
+  }
+
+  // Carte individuelle
+  &__card {
+    border: 1px solid $color-sand-dark;
+    border-radius: 2px;
+    padding: 2.5rem 1.75rem;
+    text-align: center;
+    position: relative;
+    transition: all $transition-base;
+
+    // Carte mise en avant
+    &--featured {
+      background: $color-ocean;
+      border-color: $color-ocean;
+      color: $color-white;
+      transform: scale(1.04);
+
+      @media (max-width: $bp-tablet) {
+        transform: none;
+      }
+
+      .tarifs__saison  { color: $color-gold; }
+      .tarifs__price   { color: $color-white; }
+      .tarifs__unit    { color: rgba($color-white, 0.6); }
+      .tarifs__list li { color: rgba($color-white, 0.75); border-color: rgba($color-white, 0.15); }
+
+      .btn--ocean {
+        border-color: $color-gold;
+        background: $color-gold;
+        color: $color-white;
+
+        &:hover {
+          background: $color-gold-dark;
+        }
+      }
+    }
+  }
+
+  &__badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: $color-gold;
+    color: $color-white;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  &__saison {
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $color-gold;
+    margin-bottom: 1rem;
+  }
+
+  &__price {
+    font-family: $font-display;
+    font-size: 3rem;
+    font-weight: 300;
+    color: $color-ocean;
+    line-height: 1;
+  }
+
+  &__unit {
+    font-size: 0.8rem;
+    color: $color-text-light;
+    margin-bottom: 1.75rem;
+  }
+
+  &__list {
+    margin-bottom: 2rem;
+    text-align: left;
+
+    li {
+      font-size: 0.83rem;
+      color: $color-text-light;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid $color-sand-dark;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 300;
+
+      &::before {
+        content: '—';
+        color: $color-gold;
+        font-size: 0.7rem;
+        flex-shrink: 0;
+      }
+    }
+  }
+}
